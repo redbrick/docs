@@ -51,7 +51,7 @@ ___
 
 New admins should have a local account created on each box with an ssh key loaded onto them.
 
-They should also be given a config file to access the [admin VPN](vpn.md) on [mordor](../hardware/network/mordor.md)
+They should also be given a config file to access the [admin VPN](../hardware/network/vpn.md) on [udm-beasts](../hardware/network/udm-beasts.md)
 
 ## Minecraft Servers
 

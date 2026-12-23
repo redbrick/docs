@@ -35,13 +35,13 @@ sudo ip link add name br0 type bridge
 sudo ip link set dev br0 up
 ```
 
-We'll be adding a physical interface to this bridge to allow it to communicate with the external ([UDM](../hardware/network/mordor.md)) network.
+We'll be adding a physical interface to this bridge to allow it to communicate with the external ([UDM](../hardware/network/udm-beasts.md)) network.
 
 ```bash
 sudo ip link set eno2 master br0
 ```
 
-You'll need to assign an IP address to the bridge interface. This will be used as the default address for the host. You can do this with DHCP or by assigning a static IP address. The best way to do this is to create a DHCP static lease on the [UDM](../hardware/network/mordor.md) for the bridge interface MAC address.
+You'll need to assign an IP address to the bridge interface. This will be used as the default address for the host. You can do this with DHCP or by assigning a static IP address. The best way to do this is to create a DHCP static lease on the [UDM](../hardware/network/udm-beasts.md) for the bridge interface MAC address.
 
 > [!NOTE]
 > TODO: Find out why connectivity seems to be lost when the bridge interface receives an address before the physical interface.
@@ -61,7 +61,7 @@ This will assign the VM an address on the external network. The VM will be able 
 
 You must also add `allow br0` to `/etc/qemu/bridge.conf` to allow qemu to add the tap interfaces to the bridge. [Source](https://wiki.qemu.org/Features/HelperNetworking)
 
-The VMs, once connected to the bridge, will be assigned an address via DHCP. You can assign a static IP address to the VMs by adding a DHCP static lease on the [UDM](../hardware/network/mordor.md) for the VMs MAC address. You can get the address of a VM by checking the `nomad alloc logs` for that VM and searching for `ens3`.
+The VMs, once connected to the bridge, will be assigned an address via DHCP. You can assign a static IP address to the VMs by adding a DHCP static lease on the [UDM](../hardware/network/udm-beasts.md) for the VMs MAC address. You can get the address of a VM by checking the `nomad alloc logs` for that VM and searching for `ens3`.
 
 ```bash
 nomad job status distro-vm | grep "Node ID" -A 1 | tail -n 1 | cut -d " " -f 1

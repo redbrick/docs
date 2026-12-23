@@ -1,19 +1,21 @@
 ---
-id: images
-aliases:
-  - Images
-  - Aperture Images
+title: images
+created: 2024-03-01T21:17:25
+modified: 2026-12-23T00:15:47
 tags:
   - hardware
   - aperture
   - install
   - images
-created: 2024-03-01T21:17:25
-modified: 2024-03-13T04:49:14
-title: Aperture Images
+aliases:
+  - Images
+  - Aperture Images
+id: images
 ---
 
 # Aperture Images
+
+These images are quite old but for now they're all we have…
 
 ## Servers
 

@@ -1,8 +1,11 @@
 ---
 title: index
 created: 2023-12-04T22:35:50
-modified: 2026-09-17T17:49:10
-tags: []
+modified: 2026-12-23T11:06:04
+tags:
+  - hardware
+  - details
+  - infrastructure
 aliases:
   - Hardware
 id: index
@@ -22,6 +25,8 @@ Here is a list of current hardware in Redbrick's suite of servers, switches and 
 - [**`Glados`**](aperture/glados.md)
 - [**`Wheatley`**](aperture/wheatley.md)
 - [**`Chell`**](aperture/chell.md)
+- [**`About`**](aperture/about.md)
+- [**`Images`**](aperture/images.md)
 
 ## [Sewer](sewer/index.md)
 
@@ -34,17 +39,21 @@ Here is a list of current hardware in Redbrick's suite of servers, switches and 
 - [**`Mirage`**](storage/mirage.md)
 - [**`Anubis`**](storage/anubis.md)
 
-## [Infrastructure](infrastructure/index.md)
+## [Infrastructure](miscellaneous/index.md)
 
-- [**`Habibi`**](infrastructure/habibi.md)
-- [**`Pygmalion`**](infrastructure/pygmalion.md)
+- [**`Habibi`**](miscellaneous/habibi.md)
+- [**`iDRAC`**](miscellaneous/idrac.md)
+- [**`Nexus`**](miscellaneous/nexus.md)
+- [**`Phanes`**](miscellaneous/phanes.md)
+- [**`Pygmalion`**](miscellaneous/pygmalion.md)
 
 ## [Network](network/index.md)
 
-- [**`Mordor`**](network/mordor.md)
+- [**`UDM-Beasts`**](network/udm-beasts.md)
 - [**`Isengard`**](network/isengard.md)
 - [**`Rivendell`**](network/rivendell.md)
 - [**`Arse`**](network/arse.md)
+- [**`VPN`**](network/vpn.md)
 
 ## [Power](power/index.md)
 

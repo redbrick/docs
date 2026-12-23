@@ -38,7 +38,7 @@ The terminology used here is explained [here](https://developer.hashicorp.com/no
 git clone git@github.com:redbrick/nomad.git
 ```
 
-- Connect to the [admin VPN](../procedures/vpn.md)
+- Connect to the [admin VPN](../hardware/network/vpn.md)
 - Set the `NOMAD_ADDR` environment variable:
 
 ```bash

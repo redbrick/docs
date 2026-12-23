@@ -1,8 +1,12 @@
 ---
 title: index
 created: 2026-09-03T01:44:40
-modified: 2026-09-17T17:54:58
+modified: 2026-12-23T10:45:59
 tags:
+  - hardware
+  - power
+  - details
+  - infrastructure
 aliases:
   - Power
 id: power

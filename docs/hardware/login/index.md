@@ -1,11 +1,12 @@
 ---
 title: index
 created: 2022-05-16T01:44:40
-modified: 2026-09-17T18:15:24
+modified: 2026-12-23T00:25:56
 tags:
   - login
   - details
   - getting-started
+  - hardware
 aliases:
   - Login
 id: index

@@ -1,15 +1,17 @@
 ---
-id: index
-aliases:
-  - Aperture
+title: index
+created: 2022-05-16T01:44:40
+modified: 2026-12-23T00:16:14
 tags:
   - aperture
   - details
   - getting-started
-created: 2022-05-16T01:44:40
-modified: 2024-03-13T04:49:14
-title: Aperture
+  - hardware
+aliases:
+  - Aperture
+id: index
 ---
+
 # Aperture
 
 ## What is Aperture?
@@ -29,5 +31,5 @@ If you're a new admin, this is a cheat sheet for you. In order to get broadly up
 
 So, you've hit a problem. Here's some quicklinks to some common problems:
 
-- [I can't connect to Aperture](../../procedures/vpn.md)
+- [I can't connect to Aperture](../network/vpn.md)
 - [Ansible is running into an error](../../procedures/ansible.md#common-errors)

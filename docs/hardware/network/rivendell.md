@@ -1,11 +1,15 @@
 ---
-id: rivendell
+title: rivendell
+created: 2026-06-02T00:00:00
+modified: 2026-12-23T10:46:34
+tags:
+  - network
+  - hardware
+  - switch
+  - infrastructure
 aliases:
   - Rivendell
-tags: ["network", "hardware", "switch"]
-created: 2026-06-02T00:00:00
-modified: 2026-06-02T00:00:00
-title: Rivendell
+id: rivendell
 ---
 
 # Rivendell
@@ -18,5 +22,6 @@ title: Rivendell
 
 * Used as a managed switch to create various VLANs and to apply rules in the network.
 
-## Ip Addresses:
+## Ip Addresses
+
 * 10.10.0.2

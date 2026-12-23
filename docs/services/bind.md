@@ -16,7 +16,7 @@ id: bind
 
 # Bind9 - `distro`, `ylmcc`, `wizzdom`
 
-`bind9` is our DNS provider. Currently it runs on [habibi](../hardware/infrastructure/habibi.md), but this **will** change in the near future.
+`bind9` is our DNS provider. Currently it runs on [habibi](../hardware/miscellaneous/habibi.md), but this **will** change in the near future.
 
 ## Configuration
 
